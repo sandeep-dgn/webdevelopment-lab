@@ -1,0 +1,30 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.hero {
+  background-color: #ffffff;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.product-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background-color: #f1f3f5;
+}
+
+.cart-thumb {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border: 1px solid #dee2e6;
+}
+
+.card {
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}

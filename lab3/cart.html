@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Shop - Cart</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Simple Shop</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="shop.html">Shop</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="cart.html">Cart</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Cart Content -->
+  <main class="container my-5 flex-grow-1">
+    <h1 class="h3 fw-bold mb-4">Your Shopping Cart</h1>
+
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover align-middle bg-white">
+        <thead class="table-dark">
+          <tr>
+            <th scope="col">Product</th>
+            <th scope="col">Price</th>
+            <th scope="col">Quantity</th>
+            <th scope="col">Subtotal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <div class="d-flex align-items-center gap-3">
+                <img src="images/desk-lamp.jpg" class="cart-thumb rounded" alt="Desk Lamp">
+                <span>Desk Lamp</span>
+              </div>
+            </td>
+            <td>$40.00</td>
+            <td>1</td>
+            <td>$40.00</td>
+          </tr>
+          <tr>
+            <td>
+              <div class="d-flex align-items-center gap-3">
+                <img src="images/water-bottle.jpg" class="cart-thumb rounded" alt="Water Bottle">
+                <span>Water Bottle</span>
+              </div>
+            </td>
+            <td>$20.00</td>
+            <td>1</td>
+            <td>$20.00</td>
+          </tr>
+          <tr>
+            <td>
+              <div class="d-flex align-items-center gap-3">
+                <img src="images/notebook.jpg" class="cart-thumb rounded" alt="Notebook">
+                <span>Notebook</span>
+              </div>
+            </td>
+            <td>$12.00</td>
+            <td>2</td>
+            <td>$24.00</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr class="table-light fw-bold">
+            <td colspan="3" class="text-end">Total</td>
+            <td>$84.00</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-4">
+      <a href="shop.html" class="btn btn-outline-secondary">Continue Shopping</a>
+      <p class="text-muted small mb-0">
+        Note: This is a static frontend cart for demonstration only.
+      </p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-auto">
+    <div class="container">
+      <p class="mb-0 small">&copy; 2026 Simple Shop &bull; College Web Application Lab 3</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
